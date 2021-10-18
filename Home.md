@@ -14,7 +14,7 @@ Menu+ grounds the analog input and Menu- provides a voltage of 5V * 1/11 = 0.46 
 
 ## GPS output voltage
 
-The Arduino Mega expects 5 Volts logic, and will fail if the GPS has a 3.3 V output. 
+The Arduino Mega expects 5 Volts logic, and will not read GPS properly if the GPS has a 3.3 V output. 
 
 
 ***
