@@ -12,7 +12,7 @@ or
 
 ## Buttons 
 
-Menu+ grounds the analog input and Menu- provides a voltage of 5V * 1/11 = 0.46 Volts. The function analogbuttonread() in clock_helper_routines.h counts values in a range 0...1023 corresponding to 0...5 Volts. If the value is less than 50 (corresponding to 5 Volts * 50/1023 = 0.24 Volts) it returns Menu+ and if the value is between 51 and 130 (0.25-0.63 Volts) it returns Menu-.
+Menu+ grounds the analog input and Menu- provides a voltage of 5V * 1/11 = 0.46 Volts. The function analogbuttonread() in _clock_helper_routines.h_ counts values in a range 0...1023 corresponding to 0...5 Volts. If the value is less than 50 (corresponding to 5 Volts * 50/1023 = 0.24 Volts) it returns Menu+ and if the value is between 51 and 130 (0.25-0.63 Volts) it returns Menu-.
 
 ## GPS output voltage
 
@@ -24,25 +24,25 @@ The Arduino Mega expects 5 Volts logic, and will fail if the GPS has a 3.3 V out
 # Software options
 Before commenting in/out for various options, make sure all files are the latest versions.
 
-## Set timezone 
+## Set time zone 
 
-This unfortunately has to be done both in clock_zone.h and clock_zone2.h. For e.g. US Central Time Zone (Chicago, Houston), uncomment these lines in clock_zone.h:
+This unfortunately has to be done both in _clock_zone.h_ and _clock_zone2.h_. For e.g. US Central Time Zone (Chicago, Houston), uncomment these lines in _clock_zone.h_:
 * TimeChangeRule usCDT = {"CDT", Second, Sun, Mar, 2, -300};
 * TimeChangeRule usCST = {"CST", First, Sun, Nov, 2, -360};
 * Timezone usCT(usCDT, usCST);
 
 and comment out the corresponding lines for Central European Time which is the default of the code.
 
-In addition, in clock_zone2.h this line has to be uncommented:
+In addition, in _clock_zone2.h_, this line has to be uncommented:
 * local = usCT.toLocal(utc, &tcr);
 
 The corresponding line for Central European Time has to be commented out.
 
-For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See also https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino.
+For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See also the source of the library that this function builds on: https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino.
 
 ## Date and time format
 
-This is set in clock_options.h by commenting in only one of these alternatives:
+This is set in _clock_options.h_ by commenting in only one of these alternatives:
 
 * DATEORDER = 'L': Little-endian:  22.04.2016 or 22.04 - EU
 * DATEORDER = 'M': Middle-endian:  04/22/2016 or 04/22 - US
@@ -59,7 +59,7 @@ Similarly, the separator between the hours and minutes, and between minutes and 
 
 ## Customizing the number of screens and their order
 
-This is done by setting the array 'int menuIn[]' in clock_options.h. By default all screens are enabled with 
+This is done by setting the array 'int menuIn[]' in _clock_options.h_. By default all screens are enabled with 
 
 * int menuIn[] = {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
 
@@ -77,10 +77,10 @@ Only one of the examples may be uncommented at a time.
 
 ## Ordinary time format for uncommon time formats 
 
-The binary, BCD, octal, hex etc displays will show time in decimal format also for as many seconds as set in the variable SECONDS_CLOCK_HELP. Values are from 0 (never) to 60 (always). This variable is found in clock_options.h. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
+The binary, BCD, octal, hex etc displays will show time in decimal format also for as many seconds as set in the variable SECONDS_CLOCK_HELP. Values are from 0 (never) to 60 (always). This variable is found in _clock_options.h_. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
 
 ## Native language day names for local time
 
-This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting #define FEATURE_DAY_NAME_NATIVE in clock_options.h. When set, day names are taken from the functions nativeDay() and nativeDayLong() in clock_custom_routines.h. However, when UTC time is shown, day names are always in English. 
+This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting #define FEATURE_DAY_NAME_NATIVE in _clock_options.h_. When set, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_. However, when UTC time is shown, day names are always in English. 
 
-nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in clock_native.h for the special letter ø.
+nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in _clock_native.h_ for generating the special letter ø in the LCD display.
