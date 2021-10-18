@@ -36,7 +36,7 @@ In addition, in _clock_zone2.h_, this line has to be uncommented:
 
 The corresponding line for Central European Time has to be commented out.
 
-For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See also the source of the library that this function builds on: https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino.
+For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See also the [library]( https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino) that this function builds on.
 
 ## Date and time format
 
