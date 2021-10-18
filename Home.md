@@ -73,9 +73,9 @@ For showing mainly the fancy clocks:
 
 Only one of the examples may be uncommented at a time. The contents of the screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
 
-## Ordinary time format for uncommon time formats 
+## Ordinary time as a help for uncommon time format screens
 
-The binary, BCD, octal, hex etc displays will show time in decimal format also for the first seconds in each minute. The number of seconds per minute is set in the variable 
+The binary, BCD, octal, hex etc screens may show time in decimal format also for the first seconds in each minute. The number of seconds per minute is set in the variable 
 * SECONDS_CLOCK_HELP
 
 Values are from 0 (never) to 60 (always). This variable is found in _clock_options.h_. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
