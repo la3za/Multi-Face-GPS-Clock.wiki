@@ -20,7 +20,7 @@ The Arduino Mega expects 5 Volts logic, and will fail if the GPS has a 3.3 V out
 ***
 
 # Software options
-Before commenting in/out for various options, make sure all files are the latest versions.
+Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file GPSClock.ino.
 
 ## Set time zone 
 
