@@ -73,4 +73,4 @@ The binary, BCD, octal, hex etc displays will show time in decimal format also f
 
 This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting #define FEATURE_DAY_NAME_NATIVE in clock_options.h. When set, day names are taken from the functions nativeDay() and nativeDayLong() in clock_custom_routines.h. However, when UTC time is shown, day names are always in English. 
 
-nativeDay() and nativeDayLong() so far only exist for Norwegian relaying on code in clock_native.h for the special letter ø.
+nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in clock_native.h for the special letter ø.
