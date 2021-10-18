@@ -77,12 +77,14 @@ Only one of the examples may be uncommented at a time. The contents of the scree
 
 The binary, BCD, octal, hex etc displays will show time in decimal format also for as many seconds as set in the variable 
 * SECONDS_CLOCK_HELP
+
 Values are from 0 (never) to 60 (always). This variable is found in _clock_options.h_. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
 
 ## Native language day names for local time
 
 This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting 
 * #define FEATURE_DAY_NAME_NATIVE 
+
 in _clock_options.h_. When set, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_. However, when UTC time is shown, day names are always in English. 
 
 nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in _clock_native.h_ for generating the special letter ø in the LCD display.
