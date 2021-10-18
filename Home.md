@@ -20,7 +20,7 @@ The Arduino Mega expects 5 Volts logic, and will fail if the GPS has a 3.3 V out
 ***
 
 # Software options
-Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file GPSClock.ino.
+Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file _GPSClock.ino_.
 
 ## Set time zone 
 
@@ -71,7 +71,9 @@ For the radio amateur functions WSPR sequence and NCDXF beacons, as well as sola
 For showing mainly the fancy clocks:
 * int menuIn[] = {0,1,7,8,9,10,11,12,19,20,21};
 
-Only one of the examples may be uncommented at a time. The contents of the screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
+Only one of the examples may be uncommented at a time. 
+
+The contents of the screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
 
 ## Ordinary time as a help for uncommon time format screens
 
