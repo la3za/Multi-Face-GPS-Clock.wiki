@@ -2,7 +2,7 @@
 
 ## LCD display
 
-In the file clock_options.h, choose either to uncomment
+In the file _clock_options.h_, choose either to uncomment
 * #define FEATURE_LCD_I2C    for serial interface to 20x4 LCD on 0x27 I2C address.
 
 or 
@@ -67,7 +67,7 @@ This is done by setting the array 'int menuIn[]' in clock_options.h. By default 
 For only the solar and lunar functions, set it to 
 * int menuIn[] = {0, 1, 2, 3, 4, 5};
 
-For the radio amateur functions WSPR, NCDXF beacons, as well as solar and lunar:  
+For the radio amateur functions WSPR sequence and NCDXF beacons, as well as solar and lunar functions:  
 * int menuIn[] = {0, 1, 2, 3, 4, 5, 6, 15, 16, 17, 18};
 
 For showing mainly the fancy clocks:
