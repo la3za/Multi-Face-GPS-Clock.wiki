@@ -2,9 +2,8 @@
 
 ## 20 x 4 LCD display
 
-In the file _clock_options.h_, choose either to uncomment
-* #define FEATURE_LCD_I2C    for serial interface to 20x4 LCD on 0x27 I2C address.
-or 
+In the file _clock_options.h_, choose one of this to uncomment
+* #define FEATURE_LCD_I2C for serial interface to 20x4 LCD on 0x27 I2C address.
 * #define FEATURE_LCD_4BIT  for parallel interface to 20x4 LCD.
 
 
