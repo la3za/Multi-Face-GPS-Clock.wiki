@@ -88,4 +88,6 @@ This is commented out by default, so all day names are by default in English. It
 
 in _clock_options.h_. When set, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_. However, when UTC time is shown, day names are always in English. 
 
-nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in _clock_native.h_ for generating the special letter ø in the LCD display.
+The routines nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in _clock_native.h_ for generating the special letter ø in the LCD display.
+
+The code can easily be adapted to local day names for other languages, such as French, Spanish, Swedish, German etc with adaptations for special letters á, ö, and so on. If you're interested in that, then please get in touch to develop this together.
