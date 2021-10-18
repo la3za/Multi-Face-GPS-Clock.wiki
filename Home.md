@@ -16,3 +16,5 @@ In addition, in clock_zone2.h this line has to be uncommented:
 * local = usCT.toLocal(utc, &tcr);
 and the correspond line for Central European Time has to be commented out.
 
+For time zones which are not given as examples in the code, the pattern should be obvious from the examples given. See also https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino
+
