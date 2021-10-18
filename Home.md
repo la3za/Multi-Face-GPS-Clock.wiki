@@ -18,3 +18,5 @@ and the correspond line for Central European Time has to be commented out.
 
 For time zones which are not given as examples in the code, the pattern should be obvious from the examples given. See also https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino
 
+1. Native language day names for local time. This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting #define FEATURE_DAY_NAME_NATIVE in clock_options.h. When set, day names are taken from the functions nativeDay() and nativeDayLong() in clock_custom_routines.h. When UTC time is shown, day names are always in English. 
+nativeDay() and nativeDayLong() so far only exist for Norwegian using code in  clock_native.h for the special character ø.
