@@ -41,8 +41,29 @@ Similarly, the separator between the hours and minutes, and between minutes and 
 * HOUR_SEP = ':'; // Alternatives: ':', '.', 'h', ...
 * MIN_SEP  = ':'; // Alternatives: ':', '.', 'm', ... 
 
+3. Customizing the number of screens and their order.
 
-3. Native language day names for local time. 
+This is done by setting the array 'int menuIn[]' in clock_options.h. By default all screens are enabled with 
+
+* int menuIn[] = {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
+
+Examples: 
+For only the solar and lunar functins are desired, set it to 
+* int menuIn[] = {0, 1, 2, 3, 4, 5};
+
+For the radio amateur functions WSPR, NCDXF beacons, as well as solar and lunar:  
+* int menuIn[] = {0, 1, 2, 3, 4, 5, 6, 15, 16, 17, 18};
+
+For showing mainly the fancy clocks
+* int menuIn[] = {0,1,7,8,9,10,11,12,19,20,21};
+
+Only one of the examples may be uncommented at a time.
+
+4. Ordinary time format for uncommon time formats. 
+
+The binary, BCD, octal, hex etc displays will show time in decimal format also for as many seconds as set in the variable SECONDS_CLOCK_HELP. Values are from 0 (never) to 60 (always). This variable is found in clock_options.h. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
+
+5. Native language day names for local time. 
 
 This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting #define FEATURE_DAY_NAME_NATIVE in clock_options.h. When set, day names are taken from the functions nativeDay() and nativeDayLong() in clock_custom_routines.h. However, when UTC time is shown, day names are always in English. 
 
