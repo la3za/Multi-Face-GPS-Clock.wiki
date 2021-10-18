@@ -64,7 +64,7 @@ This is done by setting the array 'int menuIn[]' in clock_options.h. By default 
 * int menuIn[] = {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
 
 
-For only the solar and lunar functins, set it to 
+For only the solar and lunar functions, set it to 
 * int menuIn[] = {0, 1, 2, 3, 4, 5};
 
 For the radio amateur functions WSPR, NCDXF beacons, as well as solar and lunar:  
