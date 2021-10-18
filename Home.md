@@ -3,6 +3,8 @@
 1. Buttons. Menu+ grounds the analog input and Menu- provides a voltage of 5V * 1/11 = 0.46 Volts. The function analogbuttonread() in clock_helper_routines.h counts values in a range 0...1023 corresponding to 0...5 Volts. If the value is less than 50 (corresponding to 5 Volts * 50/1023 = 0.24 Volts) it returns Menu+ and if the value is between 51 and 130 (0.25-0.63 Volts) it returns Menu-
 2. GPS output voltage. The Arduino Mega expects 5 Volts logic, and will fail if the GPS has a 3.3 V output. 
 
+
+
 ## Software options
 Before commenting in/out for various options, make sure all files are the latest versions
 
@@ -20,9 +22,27 @@ In addition, in clock_zone2.h this line has to be uncommented:
 
 The corresponding line for Central European Time has to be commented out.
 
-For time zones which are not given as examples in the code, the pattern should be failry obvious from the examples given. See also https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino.
+For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See also https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino.
 
-2. Native language day names for local time. 
+2. Date and time format.
+
+This is set in clock_options.h by commenting in only one of these alternatives:
+
+* DATEORDER = 'L': Little-endian:  22.04.2016 or 22.04 - EU
+* DATEORDER = 'M': Middle-endian:  04/22/2016 or 04/22 - US
+* DATEORDER = 'B': Big-endian:     2016-04-22 or 04-22 - ISO
+
+In addition, the separators between the day, month and year may be set in
+
+* DATE_SEP = '.'; // Alternatives: '.', '/', '–', ' ', ...
+
+Similarly, the separator between the hours and minutes, and between minutes and seconds may be chosen:
+
+* HOUR_SEP = ':'; // Alternatives: ':', '.', 'h', ...
+* MIN_SEP  = ':'; // Alternatives: ':', '.', 'm', ... 
+
+
+3. Native language day names for local time. 
 
 This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting #define FEATURE_DAY_NAME_NATIVE in clock_options.h. When set, day names are taken from the functions nativeDay() and nativeDayLong() in clock_custom_routines.h. However, when UTC time is shown, day names are always in English. 
 
