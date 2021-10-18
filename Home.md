@@ -75,7 +75,7 @@ Only one of the examples may be uncommented at a time. The contents of the scree
 
 ## Ordinary time format for uncommon time formats 
 
-The binary, BCD, octal, hex etc displays will show time in decimal format also for as many seconds as set in the variable 
+The binary, BCD, octal, hex etc displays will show time in decimal format also for the first seconds in each minute. The number of seconds per minute is set in the variable 
 * SECONDS_CLOCK_HELP
 
 Values are from 0 (never) to 60 (always). This variable is found in _clock_options.h_. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
