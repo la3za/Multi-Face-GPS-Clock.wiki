@@ -73,7 +73,7 @@ For the radio amateur functions WSPR sequence and NCDXF beacons, as well as sola
 For showing mainly the fancy clocks:
 * int menuIn[] = {0,1,7,8,9,10,11,12,19,20,21};
 
-Only one of the examples may be uncommented at a time. The screens corresponding to the numbers in menuIn[] can be found in the code of _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
+Only one of the examples may be uncommented at a time. The screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
 
 ## Ordinary time format for uncommon time formats 
 
