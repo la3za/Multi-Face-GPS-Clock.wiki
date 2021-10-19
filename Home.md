@@ -6,6 +6,14 @@ In the file _clock_options.h_, choose one of these to uncomment
 * #define FEATURE_LCD_I2C for serial interface to 20x4 LCD on 0x27 I2C address.
 * #define FEATURE_LCD_4BIT  for parallel interface to 20x4 LCD.
 
+## Pin numbers
+
+Assign pin numbers for the analog button string, potentiometer for LCD backlight (if desired), and output for LCD backlight in _clock_pin_settings.h_
+
+## GPS baud rate
+
+Set baud rate in the variable GPSBaud in _clock_pin_settings.h_:
+* static const uint32_t GPSBaud =  9600; 
 
 ## Buttons 
 
@@ -13,7 +21,7 @@ Menu+ grounds the analog input and Menu- provides a voltage of 5V * 1/11 = 0.46 
 
 ## GPS output voltage
 
-The Arduino Mega expects 5 Volts logic, and will not read GPS properly if the GPS has a 3.3 V output. 
+The Arduino Mega expects 5 Volts logic as from the QRPLabs QLG1 and QLG2, and will not read GPS properly if the GPS has a 3.3 V output. 
 
 
 ***
