@@ -66,7 +66,7 @@ Similarly, the separator between the hours and minutes, and between minutes and 
 
 This is done by setting the array 'int menuIn[]' in _clock_options.h_. By default all screens are enabled with 
 
-* int menuIn[] = {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
+* int menuIn[] = {0,1,2,3,4,5,22,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
 
 
 For only the solar and lunar functions, set it to 
