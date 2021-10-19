@@ -8,7 +8,7 @@ In the file _clock_options.h_, choose one of these to uncomment
 
 ## Pin numbers
 
-Assign pin numbers for the analog button string, potentiometer for LCD backlight (if desired), and output for LCD backlight in _clock_pin_settings.h_
+Assign pin numbers for the analog button string, potentiometer for LCD backlight (if desired), and PWM output for LCD backlight in _clock_pin_settings.h_
 
 ## GPS baud rate
 
@@ -43,7 +43,7 @@ In addition, in _clock_zone2.h_, this line has to be uncommented:
 
 The corresponding line for Central European Time has to be commented out.
 
-For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See also the [library]( https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino) that this function builds on.
+For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See further time zone examples in TimeZones() in _clock_custom_routines.h_ and the [library]( https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino) which is the source for the time zone functionality.
 
 ## Date and time format
 
