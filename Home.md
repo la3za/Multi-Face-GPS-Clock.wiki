@@ -1,4 +1,4 @@
-# Hardware
+# Hardware options
 
 ## 20 x 4 LCD display
 
