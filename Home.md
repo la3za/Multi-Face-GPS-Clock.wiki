@@ -1,4 +1,4 @@
-# Hardware options
+# Hardware Options
 
 ## 20 x 4 LCD display
 
@@ -26,7 +26,7 @@ The Arduino Mega expects 5 Volts logic as from the QRPLabs QLG1 and QLG2, and wi
 
 ***
 
-# Software options
+# Software Options
 Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file _GPSClock.ino_.
 
 ## Set time zone 
