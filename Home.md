@@ -29,7 +29,7 @@ Alternatively it may be set by an external trimpot directly connected to the LCD
 
 ## Pin numbers
 
-Assign pin numbers for the analog button string, parallel interface to LCD if chosen, potentiometer for LCD backlight (if desired), and PWM output for LCD backlight in _clock_pin_settings.h_
+Assign pin numbers for the rotary encoder, analog button string, parallel interface to LCD if chosen, potentiometer for LCD backlight (if desired), and PWM output for LCD backlight (if used) in _clock_pin_settings.h_
 
 ## GPS baud rate
 
