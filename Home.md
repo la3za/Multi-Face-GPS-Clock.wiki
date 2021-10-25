@@ -18,7 +18,7 @@ Version 1.0 of the code used two push buttons to increase/decrease the screen nu
 * #define FEATURE_BUTTONS         // two push buttons increase/decrease screen number
 * #define FEATURE_POTENTIOMETER   // for background light adjustment with external pot
 
-Either the rotary encoder or push buttons are needed (or both). If there is no pot, the push function of the rotary encoder may enable a change of backlight intensity by the rotary encoder. More commonly is to let a push take you directly to a favorite scree as set in the variable 
+Either the rotary encoder or push buttons are needed (or both). If there is no pot, the push function of the rotary encoder may enable a change of backlight intensity by the rotary encoder. More commonly is to let a push take you directly to a favorite screen as set in the variable 
 * const int menuFavorite = 3; // screen number for favorite
 
 In that case the backlight value is fixed and may be set by 
