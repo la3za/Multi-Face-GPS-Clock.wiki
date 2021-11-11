@@ -13,7 +13,7 @@ In the file _clock_options.h_, choose one of these to uncomment
 
 ## Rotary encoder, push buttons, pot
 
-Version 1.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.10 a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons and the pot. The variables in _clock_options.h_ are:
+Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0 a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons and the pot. The variables in _clock_options.h_ are:
 * #define FEATURE_ROTARY_ENCODER  // enable rotary encoder with push button
 * #define FEATURE_BUTTONS         // two push buttons increase/decrease screen number
 * #define FEATURE_POTENTIOMETER   // for background light adjustment with external pot
