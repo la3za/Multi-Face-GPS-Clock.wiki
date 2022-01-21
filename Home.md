@@ -6,11 +6,11 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
 ## v1.1.0
 
-ScreenLocalUTC      0
-ScreenUTCLocator    1
-ScreenLocalSun      2
-ScreenLocalSunMoon  3
-ScreenLocalMoon     4
+* ScreenLocalUTC      0
+* ScreenUTCLocator    1
+* ScreenLocalSun      2
+* ScreenLocalSunMoon  3
+* ScreenLocalMoon     4
 ScreenMoonRiseSet   5
 ScreenTimeZones     6
 ScreenBinary        7
