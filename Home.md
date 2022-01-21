@@ -4,43 +4,43 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
 # Clock faces supported
 
-## v1.1.0
+## Original in v1.1.0
 
 * ScreenLocalUTC      0
 * ScreenUTCLocator    1
 * ScreenLocalSun      2
 * ScreenLocalSunMoon  3
 * ScreenLocalMoon     4
-ScreenMoonRiseSet   5
-ScreenTimeZones     6
-ScreenBinary        7
-ScreenBinaryHorBCD  8
-ScreenBinaryVertBCD 9
-ScreenBar           10
-ScreenMengenLehrUhr 11
-ScreenLinearUhr     12
-ScreenInternalTime  13
-Screencode_Status   14
-ScreenUTCPosition   15
-ScreenNCDXFBeacons2 16  
-ScreenNCDXFBeacons1 17 
-ScreenWSPRsequence  18
-ScreenHex           19
-ScreenOctal         20
+* ScreenMoonRiseSet   5
+* ScreenTimeZones     6
+* ScreenBinary        7
+* ScreenBinaryHorBCD  8
+* ScreenBinaryVertBCD 9
+* ScreenBar           10
+* ScreenMengenLehrUhr 11
+* ScreenLinearUhr     12
+* ScreenInternalTime  13
+* Screencode_Status   14
+* ScreenUTCPosition   15
+* ScreenNCDXFBeacons2 16  
+* ScreenNCDXFBeacons1 17 
+* ScreenWSPRsequence  18
+* ScreenHex           19
+* ScreenOctal         20
 
 ## New in v1.0.3:
-ScreenHexOctalClock 21
+* ScreenHexOctalClock 21
 
 ## New in v1.0.4:
-ScreenEasterDates   22
+* ScreenEasterDates   22
 
 ## New in v1.2.0:
-ScreenLocalSunSimpler   23
-ScreenLocalSunAzEl      24
-ScreenMathClockAdd      25
-ScreenMathClockSubtract 26
-ScreenMathClockMultiply 27
-ScreenMathClockDivide   28
+* ScreenLocalSunSimpler   23
+* ScreenLocalSunAzEl      24
+* ScreenMathClockAdd      25
+* ScreenMathClockSubtract 26
+* ScreenMathClockMultiply 27
+* ScreenMathClockDivide   28
 
 # Hardware Options
 
