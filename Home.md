@@ -112,7 +112,7 @@ The contents of the screens corresponding to the numbers in menuIn[] can be foun
 
 Instead of numbers that point to the menu, variables may be used, as defined in clock_defines.h . This makes the selection easier to read.
 
-For instance, only the solar and lunar functions, are set by  
+For instance, only the solar and lunar functions are set by  
 
 * int menuIn[] = {ScreenLocalUTC, ScreenUTCLocator, ScreenLocalSunSimpler, ScreenLocalSunAzEl, ScreenLocalSunMoon, 
                 ScreenLocalMoon, ScreenMoonRiseSet, ScreenLunarEclipse};
