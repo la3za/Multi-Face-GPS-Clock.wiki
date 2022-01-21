@@ -84,6 +84,10 @@ Similarly, the separator between the hours and minutes, and between minutes and 
 * MIN_SEP  = ':'; // Alternatives: ':', '.', 'm', ... 
 
 ## Customizing the number of screens and their order
+### Starting with v1.2.0
+
+
+### Earlier versions than 1.2.0
 
 This is done by setting the array 'int menuIn[]' in _clock_options.h_. By default all screens are enabled with 
 
