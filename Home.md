@@ -84,12 +84,13 @@ Similarly, the separator between the hours and minutes, and between minutes and 
 * MIN_SEP  = ':'; // Alternatives: ':', '.', 'm', ... 
 
 ## Customizing the number of screens and their order
-### Starting with v1.2.0
+
+This is done by setting the array 'int menuIn[]' in _clock_options.h .
 
 
-### Earlier versions than 1.2.0
+### Versions 1.0.0 - 1.1.1
 
-This is done by setting the array 'int menuIn[]' in _clock_options.h_. By default all screens are enabled with 
+By default all screens are enabled with 
 
 * int menuIn[] = {0,1,2,3,4,5,22,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
 
@@ -106,6 +107,16 @@ For showing mainly the fancy clocks:
 Only one of the examples may be uncommented at a time. 
 
 The contents of the screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
+
+### Starting with v1.2.0
+
+Instead of numbers that point to the menu, variables may be used, as defined in clock_defines.h . This makes the selection easier to read.
+
+For instance, only the solar and lunar functions, is set by  
+
+* int menuIn[] = {ScreenLocalUTC, ScreenUTCLocator, ScreenLocalSunSimpler, ScreenLocalSunAzEl, ScreenLocalSunMoon, 
+                ScreenLocalMoon, ScreenMoonRiseSet, ScreenLunarEclipse};
+
 
 ## Ordinary time as a help for uncommon time format screens
 
