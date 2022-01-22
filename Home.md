@@ -6,30 +6,30 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
 ## Original in v1.1.0
 
-0. ScreenLocalUTC      0
-1. ScreenUTCLocator    1
-1. ScreenLocalSun      2
-ScreenLocalSunMoon  3
-ScreenLocalMoon     4
-ScreenMoonRiseSet   5
-ScreenTimeZones     6
-ScreenBinary        7
-ScreenBinaryHorBCD  8
-ScreenBinaryVertBCD 9
-* ScreenBar           10
-* ScreenMengenLehrUhr 11
-* ScreenLinearUhr     12
-* ScreenInternalTime  13
-* Screencode_Status   14
-* ScreenUTCPosition   15
-* ScreenNCDXFBeacons2 16  
-* ScreenNCDXFBeacons1 17 
-* ScreenWSPRsequence  18
-* ScreenHex           19
-* ScreenOctal         20
+0. ScreenLocalUTC      
+1. ScreenUTCLocator    
+1. ScreenLocalSun      
+1. ScreenLocalSunMoon  
+1. ScreenLocalMoon     
+1. ScreenMoonRiseSet   
+1. ScreenTimeZones     
+1. ScreenBinary        
+1. ScreenBinaryHorBCD  
+1. ScreenBinaryVertBCD 
+1. ScreenBar           
+1. ScreenMengenLehrUhr 
+1. ScreenLinearUhr     
+1. ScreenInternalTime  
+1. Screencode_Status   
+1. ScreenUTCPosition   
+1. ScreenNCDXFBeacons2   
+1. ScreenNCDXFBeacons1  
+1. ScreenWSPRsequence  
+1. ScreenHex           
+1. ScreenOctal         
 
 ## New in v1.0.3:
-* ScreenHexOctalClock 21
+21. ScreenHexOctalClock 21
 
 ## New in v1.0.4:
 * ScreenEasterDates   22
