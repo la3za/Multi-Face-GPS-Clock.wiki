@@ -35,13 +35,13 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 22. ScreenEasterDates   
 
 ## New in v1.2.0:
-23. ScreenLocalSunSimpler   23
-1. * ScreenLocalSunAzEl      24
-1. * ScreenMathClockAdd      25
-1. * ScreenMathClockSubtract 26
-1. * ScreenMathClockMultiply 27
-1. * ScreenMathClockDivide   28
-1. * ScreenLunarEclipse      29
+23. ScreenLocalSunSimpler  
+1. ScreenLocalSunAzEl      
+1. ScreenMathClockAdd      
+1. ScreenMathClockSubtract 
+1. ScreenMathClockMultiply 
+1. ScreenMathClockDivide   
+1. ScreenLunarEclipse      
 
 # Hardware Options
 
