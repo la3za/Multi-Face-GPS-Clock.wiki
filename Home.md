@@ -43,17 +43,19 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenMathClockDivide   
 1. ScreenLunarEclipse      
 
+The numbers here are assigned in _clock_definitions.h_
+
 # Hardware Options
 
 ## 20 x 4 LCD display
 
-In the file _clock_options.h_, choose one of these to uncomment
+In the file _clock_options.h_, choose only one of these and comment out the other one
 * #define FEATURE_LCD_I2C for serial interface to 20x4 LCD on 0x27 I2C address.
 * #define FEATURE_LCD_4BIT  for parallel interface to 20x4 LCD.
 
 ## Rotary encoder, push buttons, pot
 
-Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0 a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons and the pot. The variables in _clock_options.h_ are:
+Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0, a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons and the pot. The variables in _clock_options.h_ are:
 * #define FEATURE_ROTARY_ENCODER  // enable rotary encoder with push button
 * #define FEATURE_BUTTONS         // two push buttons increase/decrease screen number
 * #define FEATURE_POTENTIOMETER   // for background light adjustment with external pot
