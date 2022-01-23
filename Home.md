@@ -43,7 +43,7 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenMathClockDivide   
 1. ScreenLunarEclipse      
 
-The numbers here are assigned in _clock_definitions.h_
+The numbers here are assigned in _clock_defines.h_
 
 # Hardware Options
 
@@ -152,7 +152,7 @@ The contents of the screens corresponding to the numbers in menuIn[] can be foun
 
 ### Starting with v1.2.0
 
-Instead of numbers that point to the menu, variables may be used, as defined in clock_defines.h . This makes the selection easier to read.
+Instead of numbers that point to the menu, variables may be used, as defined in _clock_defines.h_. This makes the selection easier to read.
 
 For instance, only the solar and lunar functions are set by  
 
