@@ -17,7 +17,7 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenBinaryHorBCD  
 1. ScreenBinaryVertBCD 
 1. ScreenBar           
-1. ScreenMengenLehrUhr, https://en.wikipedia.org/wiki/Mengenlehreuhr
+1. ScreenMengenLehrUhr, [https://en.wikipedia.org/wiki/Mengenlehreuhr](link)
 1. ScreenLinearUhr, https://de.wikipedia.org/wiki/Linearuhr
 1. ScreenInternalTime  
 1. Screencode_Status   
