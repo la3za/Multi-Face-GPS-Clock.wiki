@@ -50,7 +50,7 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenMorse
 1. ScreenWordClock
 1. ScreenSidereal
-1. ScreenGPSInfo
+1. ScreenDemoClock
 
 The numbers here are assigned in _clock_defines.h_
 
