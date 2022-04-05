@@ -167,7 +167,6 @@ For showing mainly the fancy clocks:
 
 Only one of the examples may be uncommented at a time. 
 
-The contents of the screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
 
 ## Ordinary time as a help for uncommon time format screens
 
