@@ -139,6 +139,16 @@ Similarly, the separator between the hours and minutes, and between minutes and 
 This is done by setting the array 'int menuIn[]' in _clock_options.h .
 
 
+
+### Starting with v1.2.0
+
+Instead of numbers that point to the menu, variables may be used, as defined in _clock_defines.h_. This makes the selection easier to read.
+
+For instance, only the solar and lunar functions are set by  
+
+* int menuIn[] = {ScreenLocalUTC, ScreenUTCLocator, ScreenLocalSunSimpler, ScreenLocalSunAzEl, ScreenLocalSunMoon, 
+                ScreenLocalMoon, ScreenMoonRiseSet, ScreenLunarEclipse};
+
 ### Versions 1.0.0 - 1.1.1
 
 By default all screens are enabled with 
@@ -158,16 +168,6 @@ For showing mainly the fancy clocks:
 Only one of the examples may be uncommented at a time. 
 
 The contents of the screens corresponding to the numbers in menuIn[] can be found in _GPSClock.ino_ around lines 430-470 starting with the line "if ((dispState) == menuOrder[0])".
-
-### Starting with v1.2.0
-
-Instead of numbers that point to the menu, variables may be used, as defined in _clock_defines.h_. This makes the selection easier to read.
-
-For instance, only the solar and lunar functions are set by  
-
-* int menuIn[] = {ScreenLocalUTC, ScreenUTCLocator, ScreenLocalSunSimpler, ScreenLocalSunAzEl, ScreenLocalSunMoon, 
-                ScreenLocalMoon, ScreenMoonRiseSet, ScreenLunarEclipse};
-
 
 ## Ordinary time as a help for uncommon time format screens
 
