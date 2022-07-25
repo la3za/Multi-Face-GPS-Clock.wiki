@@ -184,7 +184,7 @@ Starting from v1.4.0 (2022-07-25), the language may be changed by setting FEATUR
 
 When set to a language other than English, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_ whenever local time is shown. Day names for UTC time are always in English and will not change.
 
-The code can easily be adapted to more languages.
+The code can easily be adapted to more languages, especially those that require no additional special characters beyond those already in use.  
 
 # Arduino Libraries
 
