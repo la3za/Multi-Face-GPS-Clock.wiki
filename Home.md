@@ -177,14 +177,13 @@ Values are from 0 (never) to 60 (always). This variable is found in _clock_optio
 
 ## Native language day names for local time
 
-This is commented out by default, so all day names are by default in English. It may be enabled by uncommenting 
-* #define FEATURE_DAY_NAME_NATIVE 
+This is by default English since 
+* #define FEATURE_NATIVE_LANGUAGE '  ' in _clock_options.h_.
+It may be changed by setting it to one of these: 'no', 'se', 'dk', 'is', 'de', 'fr', 'es' with adaptations for special letters ø, ö, å, á, é, ð, þ.
 
-in _clock_options.h_. When set, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_ whenever local time is shown. Day names for UTC time are always in English and will not change.
+When set to a language other than English, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_ whenever local time is shown. Day names for UTC time are always in English and will not change.
 
-The routines nativeDay() and nativeDayLong() so far only exist for Norwegian relying on code in _clock_native.h_ for generating the special letter ø in the LCD display.
-
-The code can easily be adapted to local day names for other languages, such as French, Spanish, Swedish, German etc with adaptations for special letters á, ö, and so on. If you're interested in that, then please get in touch to develop this together.
+The code can easily be adapted to more languages.
 
 # Arduino Libraries
 
