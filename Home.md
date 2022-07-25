@@ -179,7 +179,8 @@ Values are from 0 (never) to 60 (always). This variable is found in _clock_optio
 
 This is by default English since 
 * #define FEATURE_NATIVE_LANGUAGE '  ' in _clock_options.h_.
-It may be changed by setting it to one of these: 'no', 'se', 'dk', 'is', 'de', 'fr', 'es' with adaptations for special letters ø, ö, å, á, é, ð, þ.
+
+It may be changed by setting FEATURE_NATIVE_LANGUAGE to one of these: 'no', 'se', 'dk', 'is', 'de', 'fr', 'es' with automatic adaptations for special letters ø, ö, å, á, é, ð, þ.
 
 When set to a language other than English, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_ whenever local time is shown. Day names for UTC time are always in English and will not change.
 
