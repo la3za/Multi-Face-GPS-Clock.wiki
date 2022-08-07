@@ -26,6 +26,7 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenNCDXFBeacons1  
 1. ScreenWSPRsequence, [link](https://physics.princeton.edu//pulsar/K1JT/doc/wspr/wspr-main.html#BANDHOPPING)
 
+[See examples here.](https://la3za.blogspot.com/2021/09/gps-clock.html)
 ## New in v1.0.1 (2021-09-29):
 19. ScreenHex           
 1. ScreenOctal         
@@ -34,7 +35,9 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 21. ScreenHexOctalClock 
 
 ## New in v1.0.4 (2021-10-18):
-22. ScreenEasterDates   
+22. ScreenEasterDates  
+
+[See examples here.](https://la3za.blogspot.com/2021/10/updated-gpsclock.html) 
 
 ## New in v1.2.0 (2022-01-22):
 23. ScreenLocalSunSimpler  
@@ -43,7 +46,9 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenMathClockSubtract 
 1. ScreenMathClockMultiply 
 1. ScreenMathClockDivide   
-1. ScreenLunarEclipse      
+1. ScreenLunarEclipse    
+
+[See examples here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
 
 ## New in v1.3.0 (2022-04-05):
 30. ScreenRoman 
@@ -51,6 +56,8 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 1. ScreenWordClock
 1. ScreenSidereal
 1. ScreenDemoClock
+
+[See examples here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
 
 The numbers here are assigned in _clock_defines.h_
 
@@ -180,7 +187,7 @@ Values are from 0 (never) to 60 (always). This variable is found in _clock_optio
 This is by default English since 
 * #define FEATURE_NATIVE_LANGUAGE '  ' in _clock_options.h_.
 
-Starting from v1.4.0 (2022-07-25), the language may be changed by setting FEATURE_NATIVE_LANGUAGE to one of these: 'no', 'se', 'dk', 'is', 'de', 'fr', 'es' with automatic adaptations for special letters ø, ö, å, á, é, ð, and þ.
+Starting from v1.4.0 (2022-07-25), the language may be changed by setting FEATURE_NATIVE_LANGUAGE to one of these: 'no', 'se', 'dk', 'is', 'de', 'fr', 'es' with automatic adaptations for special letters ø, ö, å, á, é, ð, and þ. [See examples here.](https://la3za.blogspot.com/2022/08/french-spanish-german-icelandic-swedish.html)
 
 When set to a language other than English, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_ whenever local time is shown. Day names for UTC time are always in English and will not change.
 
