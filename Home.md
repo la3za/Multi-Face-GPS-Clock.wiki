@@ -188,6 +188,7 @@ The code can easily be adapted to more languages, especially those that require 
 
 # Arduino Libraries
 
+These libraries need to be installed properly according to how the [Arduino environment expects them.](https://docs.arduino.cc/software/ide-v1/tutorials/installing-libraries): 
 * [TinyGPS++.h](http://arduiniana.org/libraries/tinygpsplus/) - for GPS data interpretation 
 * [Timelib.h](https://github.com/PaulStoffregen/Time) - timekeeping functionality
 * [Timezone_Generic.h](https://github.com/khoih-prog/Timezone_Generic) - for time zones and automatic handling of daylight saving
