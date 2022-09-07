@@ -6,58 +6,141 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
 ## Original in v1.0.0 (2021-09-24)
 
-0. ScreenLocalUTC  
-<img src="Images/00-LocalUTC.jpg" width="40%">    
-1. ScreenUTCLocator   
-<img src="Images/01-UTCLocator.jpg" width="40%"> 
-1. ScreenLocalSun    
-<img src="Images/02-LocalSun.jpg" width="40%">   
-1. ScreenLocalSunMoon  
-1. ScreenLocalMoon     
-1. ScreenMoonRiseSet   
-1. ScreenTimeZones     
-1. ScreenBinary        
-1. ScreenBinaryHorBCD  
-1. ScreenBinaryVertBCD 
-1. ScreenBar           
-1. ScreenMengenLehrUhr, [link](https://en.wikipedia.org/wiki/Mengenlehreuhr)
-1. ScreenLinearUhr, [link](https://de.wikipedia.org/wiki/Linearuhr)
+0. ScreenLocalUTC:  
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/00-LocalUTC.jpg" width="40%">    
+
+1. ScreenUTCLocator:   
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/01-UTCLocator.jpg" width="40%"> 
+
+1. ScreenLocalSun:   
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/02-LocalSun.jpg" width="40%"> 
+ 
+1. ScreenLocalSunMoon:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/03-LocalSunMoon.jpg" width="40%"> 
+  
+1. ScreenLocalMoon:     
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/04-LocalMoon.jpg" width="40%"> 
+
+1. ScreenMoonRiseSet:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/05-MoonRiseSet.jpg" width="40%"> 
+   
+1. ScreenTimeZones:     
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/06-TimeZones.jpg" width="40%"> 
+
+1. ScreenBinary;
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/07b-Binary.jpg" width="40%"> 
+        
+1. ScreenBinaryHorBCD:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/08-BCD.jpg" width="40%"> 
+  
+1. ScreenBinaryVertBCD:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/09-BCD.jpg" width="40%"> 
+
+1. ScreenBar:    
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/10-Bar.jpg" width="40%"> 
+       
+1. ScreenMengenLehrUhr, [link](https://en.wikipedia.org/wiki/Mengenlehreuhr):
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/11-MengenLehrUhr.jpg" width="40%"> 
+
+1. ScreenLinearUhr, [link](https://de.wikipedia.org/wiki/Linearuhr):
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/12-LinearUhr.jpg" width="40%"> 
+
 1. ScreenInternalTime  
 1. Screencode_Status   
-1. ScreenUTCPosition   
-1. ScreenNCDXFBeacons2, [link](https://www.ncdxf.org/beacon/)
-1. ScreenNCDXFBeacons1  
-1. ScreenWSPRsequence, [link](https://physics.princeton.edu//pulsar/K1JT/doc/wspr/wspr-main.html#BANDHOPPING)
+1. ScreenUTCPosition:  
 
-[See examples here.](https://la3za.blogspot.com/2021/09/gps-clock.html)
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/15b-UTCPosition.jpg" width="40%"> 
+ 
+1. ScreenNCDXFBeacons2, [link](https://www.ncdxf.org/beacon/):
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/16-NCDXFBeacons.jpg" width="40%"> 
+
+1. ScreenNCDXFBeacons1:  
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/17-NCDXFBeacons.jpg" width="40%"> 
+
+1. ScreenWSPRsequence, [link](https://physics.princeton.edu//pulsar/K1JT/doc/wspr/wspr-main.html#BANDHOPPING):
+
+   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/18-WSPRSequence.jpg" width="40%"> 
+
+[See examples here also.](https://la3za.blogspot.com/2021/09/gps-clock.html)
 ## New in v1.0.1 (2021-09-29):
 19. ScreenHex           
 1. ScreenOctal         
 
 ## New in v1.0.3 (2021-10-11):
-21. ScreenHexOctalClock 
+21. ScreenHexOctalClock: 
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/21-BinOctDecHex.jpg" width="40%"> 
 
 ## New in v1.0.4 (2021-10-18):
-22. ScreenEasterDates  
+22. ScreenEasterDates: 
 
-[See examples here.](https://la3za.blogspot.com/2021/10/updated-gpsclock.html) 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/22-Easter.jpg" width="40%">  
+
+[See examples here also.](https://la3za.blogspot.com/2021/10/updated-gpsclock.html) 
 
 ## New in v1.2.0 (2022-01-22):
-23. ScreenLocalSunSimpler  
-1. ScreenLocalSunAzEl      
-1. ScreenMathClockAdd, [link](https://www.albertclock.com/)
-1. ScreenMathClockSubtract 
-1. ScreenMathClockMultiply 
-1. ScreenMathClockDivide   
+23. ScreenLocalSunSimpler:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/SunUpDown.jpg" width="40%"> 
+ 
+1. ScreenLocalSunAzEl:  
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/SolarElevation.jpg" width="40%"> 
+    
+1. ScreenMathClockAdd, [link](https://www.albertclock.com/):
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/MathAdd.jpg" width="40%"> 
+
+1. ScreenMathClockSubtract: 
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/MathSub.jpg" width="40%"> 
+
+1. ScreenMathClockMultiply: 
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/MathMult.jpg" width="40%"> 
+
+1. ScreenMathClockDivide:   
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/MathDiv.jpg" width="40%"> 
+
 1. ScreenLunarEclipse    
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LunarEclipses.jpg" width="40%"> 
 
 [See examples here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
 
 ## New in v1.3.0 (2022-04-05):
 30. ScreenRoman 
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Roman.jpg" width="40%"> 
+
 1. ScreenMorse
-1. ScreenWordClock
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Morse.jpg" width="40%"> 
+
+1. ScreenWordClock:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Word.jpg" width="40%"> 
+
 1. ScreenSidereal
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Sidereal.jpg" width="40%"> 
+
 1. ScreenDemoClock
 
 [See examples here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
