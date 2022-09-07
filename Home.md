@@ -118,18 +118,18 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/MathDiv.jpg" width="40%"> 
 
-1. ScreenLunarEclipse    
+1. ScreenLunarEclipse:  
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LunarEclipses.jpg" width="40%"> 
 
 [See examples here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
 
 ## New in v1.3.0 (2022-04-05):
-30. ScreenRoman 
+30. ScreenRoman:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Roman.jpg" width="40%"> 
 
-1. ScreenMorse
+1. ScreenMorse:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Morse.jpg" width="40%"> 
 
@@ -137,11 +137,11 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Word.jpg" width="40%"> 
 
-1. ScreenSidereal
+1. ScreenSidereal:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Sidereal.jpg" width="40%"> 
 
-1. ScreenDemoClock
+1. ScreenDemoClock:
 
 [See examples here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
 
