@@ -149,6 +149,42 @@ The different clock faces are shown according to the variable in the code that s
 
 The numbers here are assigned in _clock_defines.h_
 
+# Local languages supported
+The day name when local time is displayed may be shown in one of the following languages in addition to English. UTC day name is always in English.
+
+## Original in v1.0.0 (2021-09-24)
+
+1. English:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/engelsk.jpg" width="40%"> 
+
+1. Norwegian (and Danish):
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/norsk.jpg" width="40%"> 
+
+## New in v1.4.0 (2022-07-25):
+
+1. French:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/fransk.jpg" width="40%"> 
+
+1. German:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/tysk.jpg" width="40%"> 
+
+1. Spanish:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/spansk.jpg" width="40%"> 
+
+1. Swedish:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/svensk.jpg" width="40%"> 
+
+1. Icelandic:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/islandsk.jpg" width="40%"> 
+
+
 # Hardware Options
 
 ## 20 x 4 LCD display
