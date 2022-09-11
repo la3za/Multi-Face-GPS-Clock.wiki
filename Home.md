@@ -4,6 +4,8 @@ The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and po
 
 # Clock faces supported
 
+The different clock faces are shown according to the variable in the code that selects them. This variable is always prefixed with ‘Screen’ and then a few words that describe the screen. 
+
 ## Original in v1.0.0 (2021-09-24)
 
 0. ScreenLocalUTC:  
