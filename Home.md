@@ -164,7 +164,7 @@ The day name when local time is displayed may be shown in one of the following l
 
 ## New in v1.4.0 (2022-07-25):
 
-1. French:
+3. French:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/fransk.jpg" width="40%"> 
 
