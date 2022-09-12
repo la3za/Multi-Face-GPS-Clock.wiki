@@ -172,7 +172,7 @@ The day name when local time is displayed may be shown in one of the following l
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/tysk.jpg" width="40%"> 
 
-1. Spanish:
+1. Spanish, supporting display of á and é:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/spansk.jpg" width="40%"> 
 
@@ -180,7 +180,7 @@ The day name when local time is displayed may be shown in one of the following l
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/svensk.jpg" width="40%"> 
 
-1. Icelandic:
+1. Icelandic, with display of á, ð, and Þ:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/islandsk.jpg" width="40%"> 
 
