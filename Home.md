@@ -88,11 +88,11 @@ The different clock faces are shown according to the variable in the code that s
 ## New in v1.0.1 (2021-09-29):
 19. ScreenHex  
 
-  <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Hex.jpg" width="40%"> 
+   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Hex.jpg" width="40%"> 
          
 1. ScreenOctal         
 
-  <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Octal.jpg" width="40%"> 
+   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Octal.jpg" width="40%"> 
 
 ## New in v1.0.3 (2021-10-11):
 21. ScreenHexOctalClock: 
@@ -135,7 +135,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LunarEclipses.jpg" width="40%"> 
 
-[See examples here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
+[See also examples here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
 
 ## New in v1.3.0 (2022-04-05):
 30. ScreenRoman:
@@ -154,6 +154,8 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Sidereal.jpg" width="40%"> 
 
+[See also examples here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
+
 ## New in v1.5.0 (2022-11-03):
 
 34. ScreenLocalUTCWeek      
@@ -169,7 +171,7 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenPlanetsOuter 
 
-    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/OuterPlanets.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/PlanetsOuter.jpg" width="40%"> 
 
 1. ScreenISOHebIslam
 
@@ -181,9 +183,8 @@ The different clock faces are shown according to the variable in the code that s
 
 ## New in v1.3.0 (2022-04-05):
 
-1. ScreenDemoClock:
+39. ScreenDemoClock
 
-[See examples here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
 
 The numbers here are assigned in _clock_defines.h_
 
