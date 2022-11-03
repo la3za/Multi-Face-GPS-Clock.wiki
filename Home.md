@@ -88,11 +88,11 @@ The different clock faces are shown according to the variable in the code that s
 ## New in v1.0.1 (2021-09-29):
 19. ScreenHex  
 
-   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Hex.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Hex.jpg" width="40%"> 
          
 1. ScreenOctal         
 
-   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Octal.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Octal.jpg" width="40%"> 
 
 ## New in v1.0.3 (2021-10-11):
 21. ScreenHexOctalClock: 
