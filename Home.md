@@ -34,7 +34,7 @@ The different clock faces are shown according to the variable in the code that s
    
 1. ScreenTimeZones:     
 
-    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/06-TimeZones.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/06b-TimeZones.jpg" width="40%"> 
 
 1. ScreenBinary;
 
