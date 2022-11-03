@@ -22,7 +22,7 @@ The different clock faces are shown according to the variable in the code that s
  
 1. ScreenLocalSunMoon:
 
-    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/03-LocalSunMoon.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalSunMoon.jpg" width="40%"> 
   
 1. ScreenLocalMoon:     
 
@@ -61,7 +61,13 @@ The different clock faces are shown according to the variable in the code that s
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/12-LinearUhr.jpg" width="40%"> 
 
 1. ScreenInternalTime  
-1. Screencode_Status   
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/InternalTime.jpg" width="40%">
+
+1. Screencode_Status  
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Status.jpg" width="40%"> 
+
 1. ScreenUTCPosition:  
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/15b-UTCPosition.jpg" width="40%"> 
@@ -80,8 +86,13 @@ The different clock faces are shown according to the variable in the code that s
 
 [See examples here also.](https://la3za.blogspot.com/2021/09/gps-clock.html)
 ## New in v1.0.1 (2021-09-29):
-19. ScreenHex           
+19. ScreenHex  
+
+  <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Hex.jpg" width="40%"> 
+         
 1. ScreenOctal         
+
+  <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Octal.jpg" width="40%"> 
 
 ## New in v1.0.3 (2021-10-11):
 21. ScreenHexOctalClock: 
@@ -142,6 +153,33 @@ The different clock faces are shown according to the variable in the code that s
 1. ScreenSidereal:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Sidereal.jpg" width="40%"> 
+
+## New in v1.5.0 (2022-11-03):
+
+34. ScreenLocalUTCWeek      
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalUTCWeek.jpg" width="40%"> 
+
+1. ScreenPlanetsInner
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/InnerPlanetsSolar.jpg" width="40%"> 
+
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/InnerPlanetsLunar.jpg" width="40%"> 
+
+1. ScreenPlanetsOuter 
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/OuterPlanets.jpg" width="40%"> 
+
+1. ScreenISOHebIslam
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/IslamicJewish.jpg" width="40%"> 
+
+1. ScreenGPSInfo
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/GPSStatus.jpg" width="40%"> 
+
+## New in v1.3.0 (2022-04-05):
 
 1. ScreenDemoClock:
 
