@@ -181,11 +181,16 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/GPSStatus.jpg" width="40%"> 
 
+## New in v1.6.0 (2023-04-14):
+1. ScreenChemicalElements
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Chemical.jpg" width="40%"> 
+
 [See also examples here.](https://la3za.blogspot.com/2022/11/planet-positions-for-multi-face-gps.html)  
 
 ## New in v1.3.0 (2022-04-05):
 
-39. ScreenDemoClock
+40. ScreenDemoClock
 
 
 The numbers here are assigned in _clock_defines.h_
