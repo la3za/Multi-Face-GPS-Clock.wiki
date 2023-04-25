@@ -84,7 +84,7 @@ The different clock faces are shown according to the variable in the code that s
 
    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/18-WSPRSequence.jpg" width="40%"> 
 
-[See examples here also.](https://la3za.blogspot.com/2021/09/gps-clock.html)
+[See explanation here also.](https://la3za.blogspot.com/2021/09/gps-clock.html)
 ## New in v1.0.1 (2021-09-29):
 19. ScreenHex  
 
@@ -104,7 +104,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/22-Easter.jpg" width="40%">  
 
-[See examples here also.](https://la3za.blogspot.com/2021/10/updated-gpsclock.html) 
+[See explanation here also.](https://la3za.blogspot.com/2021/10/updated-gpsclock.html) 
 
 ## New in v1.2.0 (2022-01-22):
 23. ScreenLocalSunSimpler:
@@ -135,7 +135,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LunarEclipses.jpg" width="40%"> 
 
-[See also examples here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
+[See also explanation here.](https://la3za.blogspot.com/2022/02/more-functions-for-arduino-gps-clock.html)  
 
 ## New in v1.3.0 (2022-04-05):
 30. ScreenRoman:
@@ -154,7 +154,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Sidereal.jpg" width="40%"> 
 
-[See also examples here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
+[See also explanation here.](https://la3za.blogspot.com/2022/04/even-more-functions-for-arduino-gps.html)
 
 ## New in v1.5.0 (2022-11-03):
 
@@ -181,12 +181,14 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/GPSStatus.jpg" width="40%"> 
 
+[See also explanation here.](https://la3za.blogspot.com/2022/11/planet-positions-for-multi-face-gps.html)  
+
 ## New in v1.6.0 (2023-04-14):
 39. ScreenChemicalElements
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Chemical.jpg" width="40%"> 
 
-[See also examples here.](https://la3za.blogspot.com/2022/11/planet-positions-for-multi-face-gps.html)  
+[See also explanation here.](https://la3za.blogspot.com/2023/04/clock-cycles-through-chemical-elements.html)  
 
 ## New in v1.3.0 (2022-04-05):
 
