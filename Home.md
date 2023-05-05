@@ -206,7 +206,7 @@ The day name when local time is displayed may be shown in one of the following l
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/engelsk.jpg" width="40%"> 
 
-1. Norwegian (and Danish):
+1. Norwegian (and Danish) with display of ø:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/norsk.jpg" width="40%"> 
 
@@ -224,7 +224,7 @@ The day name when local time is displayed may be shown in one of the following l
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/spansk.jpg" width="40%"> 
 
-1. Swedish:
+1. Swedish with display of ö and å:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/svensk.jpg" width="40%"> 
 
