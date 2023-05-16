@@ -64,7 +64,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/InternalTime.jpg" width="40%">
 
-1. Screencode_Status  
+1. ScreenCode_Status  
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Status.jpg" width="40%"> 
 
