@@ -241,6 +241,8 @@ In the file _clock_options.h_, choose only one of these and comment out the othe
 * #define FEATURE_LCD_I2C for serial interface to 20x4 LCD on 0x27 I2C address.
 * #define FEATURE_LCD_4BIT  for parallel interface to 20x4 LCD.
 
+--- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user, except the kind of LCD (above). All the other parameters discussed subsequenctly here, can be set by using the rotary encoder. ---
+
 ## Rotary encoder, push buttons, pot
 
 Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0, a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons and the pot. The variables in _clock_options.h_ are:
@@ -278,6 +280,9 @@ The Arduino Mega expects 5 Volts logic as from the QRPLabs QLG1 and QLG2, and wi
 ***
 
 # Software Options
+
+--- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user ---
+
 Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file _GPSClock.ino_.
 
 ## Set time zone 
