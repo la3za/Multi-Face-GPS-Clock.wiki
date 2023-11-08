@@ -241,7 +241,7 @@ In the file _clock_options.h_, choose only one of these and comment out the othe
 * #define FEATURE_LCD_I2C for serial interface to 20x4 LCD on 0x27 I2C address.
 * #define FEATURE_LCD_4BIT  for parallel interface to 20x4 LCD.
 
---- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user, except the kind of LCD (above). All the other parameters discussed subsequenctly here, can be set by using the rotary encoder. ---
+--- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user, except the kind of LCD (above), and pin numbers (see below). All other parameters discussed subsequenctly here, can be set by using the rotary encoder. ---
 
 ## Rotary encoder, push buttons, pot
 
@@ -265,7 +265,7 @@ Assign pin numbers for the rotary encoder, analog button string, parallel interf
 
 ## GPS baud rate
 
-Set baud rate in the variable GPSBaud in _clock_pin_settings.h_:
+(Obsolete in ve 2.0.0) Set baud rate in the variable GPSBaud in _clock_pin_settings.h_:
 * static const uint32_t GPSBaud =  9600; 
 
 ## Buttons 
