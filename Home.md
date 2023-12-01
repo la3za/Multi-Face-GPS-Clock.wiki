@@ -243,30 +243,21 @@ In the file _clock_options.h_, choose only one of these and comment out the othe
 
 --- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user, except the kind of LCD (above), and pin numbers (see below). All other parameters discussed subsequenctly here, can be set by using the rotary encoder. ---
 
-## Rotary encoder, push buttons, pot
+## Rotary encoder, push buttons
 
-Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0, a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons and the pot. The variables in _clock_options.h_ are:
+Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0, a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons. The variables in _clock_options.h_ are:
 * #define FEATURE_ROTARY_ENCODER  // enable rotary encoder with push button
 * #define FEATURE_BUTTONS         // two push buttons increase/decrease screen number
-* #define FEATURE_POTENTIOMETER   // for background light adjustment with external pot
 
-Either the rotary encoder or push buttons are needed (or both). If there is no pot, the push function of the rotary encoder may enable a change of backlight intensity by the rotary encoder. More commonly is to let a push take you directly to a favorite screen as set in the variable 
-* const int menuFavorite = 3; // screen number for favorite
-
-In that case the backlight value is fixed and may be set by 
-
-* int backlightVal = 100; // (0...256) 
-
-Alternatively it may be set by an external trimpot directly connected to the LCD backlight as shown in the schematic.
+Either the rotary encoder or push buttons are needed (or both). The menu system which was new in version 2.0.0 requires the rotary encoder.
 
 ## Pin numbers
 
-Assign pin numbers for the rotary encoder, analog button string, parallel interface to LCD if chosen, potentiometer for LCD backlight (if desired), and PWM output for LCD backlight (if used) in _clock_pin_settings.h_
+Assign pin numbers for the rotary encoder, analog button string, parallel interface to LCD if chosen, and PWM output for LCD backlight in _clock_pin_settings.h_
 
 ## GPS baud rate
 
-(Obsolete in ve 2.0.0) Set baud rate in the variable GPSBaud in _clock_pin_settings.h_:
-* static const uint32_t GPSBaud =  9600; 
+Starting from version 2.0.0, it can be set from the menu system, by a short press on the rotary encoder push button. 
 
 ## Buttons 
 
@@ -281,7 +272,7 @@ The Arduino Mega expects 5 Volts logic as from the QRPLabs QLG1 and QLG2, and wi
 
 # Software Options
 
---- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user ---
+--- Starting with ver 2.0 of the software, an ordinary user does not need to edit any of the files ---
 
 Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file _GPSClock.ino_.
 
