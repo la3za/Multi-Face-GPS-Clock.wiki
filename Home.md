@@ -274,7 +274,7 @@ The Arduino Mega expects 5 Volts logic as from the QRPLabs QLG1 and QLG2, and wi
 
 # Software Options
 
-Starting with ver 2 of the software, an ordinary user does not need to edit any of the files for choosing options. [See link to YouTube video on main page for setup] (https://github.com/la3za/Multi-Face-GPS-Clock) of GPS baudrate, PPS interrupt on/off (v 2.1 software), timezone, date format, local language, backlight level, 
+Starting with version 2 of the software, an ordinary user does not need to edit any of the files for choosing options. [See link to YouTube video on main page for setup] (https://github.com/la3za/Multi-Face-GPS-Clock) of GPS baudrate, PPS interrupt on/off (v 2.1 software), timezone, date format, local language, backlight level, 
 
 # Arduino Libraries
 
