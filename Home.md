@@ -50,7 +50,7 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenBar:    
 
-    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/10-Bar.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/10-Bar-2.1.jpg" width="40%"> 
        
 1. ScreenMengenLehrUhr, [link](https://en.wikipedia.org/wiki/Mengenlehreuhr):
 
@@ -58,7 +58,7 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenLinearUhr, [link](https://de.wikipedia.org/wiki/Linearuhr):
 
-    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/12-LinearUhr.jpg" width="40%"> 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/12-LinearUhr-2.1.jpg" width="40%"> 
 
 1. ScreenInternalTime  
 
@@ -66,8 +66,10 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenCodeStatus  
 
-    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Status.jpg" width="40%"> 
+    New in v 2.1 is PPS (pulse per second) interrupt 1 or 0.
 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Status-2.1.jpg" width="40%"> 
+    
 1. ScreenUTCPosition:  
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/15b-UTCPosition.jpg" width="40%"> 
@@ -82,7 +84,7 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenWSPRsequence, [link](https://physics.princeton.edu//pulsar/K1JT/doc/wspr/wspr-main.html#BANDHOPPING):
 
-   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/18-WSPRSequence.jpg" width="40%"> 
+   <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/18-WSPRSequence-2.1.jpg" width="40%"> 
 
 [See explanation here also.](https://la3za.blogspot.com/2021/09/gps-clock.html)
 ## New in v1.0.1 (2021-09-29):
@@ -224,11 +226,11 @@ The day name when local time is displayed may be shown in one of the following l
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/spansk.jpg" width="40%"> 
 
-1. Swedish with display of ö and å:
+1. Swedish with display of ö and å (optional by editing clock_options.h):
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/svensk.jpg" width="40%"> 
 
-1. Icelandic, with display of á, ð, and Þ:
+1. Icelandic, with display of á, ð, and Þ (optional by editing clock_options.h):
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/islandsk.jpg" width="40%"> 
 
@@ -241,15 +243,15 @@ In the file _clock_options.h_, choose only one of these and comment out the othe
 * #define FEATURE_LCD_I2C for serial interface to 20x4 LCD on 0x27 I2C address.
 * #define FEATURE_LCD_4BIT  for parallel interface to 20x4 LCD.
 
---- Note that starting with ver 2.0 of the software, there is no need to edit any of the files for an ordinary user, except the kind of LCD (above), and pin numbers (see below). All other parameters discussed subsequenctly here, can be set by using the rotary encoder. ---
+Note that starting with ver 2 of the software, there is no need to edit any of the files for an ordinary user, except the kind of LCD (above), and pin numbers (see below). All other parameters can be set by using the rotary encoder. 
 
 ## Rotary encoder, push buttons
 
-Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. In addition a pot was used for setting LCD backlight intensity. Starting from version 1.1.0, a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons. The variables in _clock_options.h_ are:
+Version 1.0.0 of the code used two push buttons to increase/decrease the screen number to be displayed. Starting from version 1.1.0, a rotary encoder with a push button is also supported which can be used by itself or in addition to the push buttons. The variables in _clock_options.h_ are:
 * #define FEATURE_ROTARY_ENCODER  // enable rotary encoder with push button
 * #define FEATURE_BUTTONS         // two push buttons increase/decrease screen number
 
-Either the rotary encoder or push buttons are needed (or both). The menu system which was new in version 2.0.0 requires the rotary encoder.
+Either the rotary encoder or push buttons are needed (or both). The menu system which was new in version 2, requires the rotary encoder.
 
 ## Pin numbers
 
@@ -257,7 +259,7 @@ Assign pin numbers for the rotary encoder, analog button string, parallel interf
 
 ## GPS baud rate
 
-Starting from version 2.0.0, it can be set from the menu system, by a short press on the rotary encoder push button. 
+Starting from version 2., it can be set from the menu system, by a short press on the rotary encoder push button. 
 
 ## Buttons 
 
@@ -272,94 +274,7 @@ The Arduino Mega expects 5 Volts logic as from the QRPLabs QLG1 and QLG2, and wi
 
 # Software Options
 
---- Starting with ver 2.0 of the software, an ordinary user does not need to edit any of the files ---
-
-Before commenting in/out for various options, make sure all files are the latest versions. The code is written in such a way that it is not necessary to edit anything in the main file _GPSClock.ino_.
-
-## Set time zone 
-
-This unfortunately has to be done both in _clock_zone.h_ and _clock_zone2.h_. For e.g. US Central Time Zone (Chicago, Houston), uncomment these lines in _clock_zone.h_:
-* TimeChangeRule usCDT = {"CDT", Second, Sun, Mar, 2, -300};
-* TimeChangeRule usCST = {"CST", First, Sun, Nov, 2, -360};
-* Timezone usCT(usCDT, usCST);
-
-and comment out the corresponding lines for Central European Time which is the default of the code.
-
-In addition, in _clock_zone2.h_, this line has to be uncommented:
-* local = usCT.toLocal(utc, &tcr);
-
-The corresponding line for Central European Time has to be commented out.
-
-For time zones which are not given as examples in the code, the pattern should be fairly obvious from the examples given. See further time zone examples in TimeZones() in _clock_custom_routines.h_ and the [library]( https://github.com/JChristensen/Timezone/blob/master/examples/WorldClock/WorldClock.ino) which is the source for the time zone functionality.
-
-## Date and time format
-
-This is set in _clock_options.h_ by commenting in only one of these alternatives:
-
-* DATEORDER = 'L': Little-endian:  22.04.2016 or 22.04 - EU
-* DATEORDER = 'M': Middle-endian:  04/22/2016 or 04/22 - US
-* DATEORDER = 'B': Big-endian:     2016-04-22 or 04-22 - ISO
-
-In addition, the separators between the day, month and year may be set in
-
-* DATE_SEP = '.'; // Alternatives: '.', '/', '–', ' ', ...
-
-Similarly, the separator between the hours and minutes, and between minutes and seconds may be chosen:
-
-* HOUR_SEP = ':'; // Alternatives: ':', '.', 'h', ...
-* MIN_SEP  = ':'; // Alternatives: ':', '.', 'm', ... 
-
-## Customizing the number of screens and their order
-
-This is done by setting the array 'int menuIn[]' in _clock_options.h .
-
-
-
-### Starting with v1.2.0
-
-Instead of numbers that point to the menu, variables may be used, as defined in _clock_defines.h_. This makes the selection easier to read.
-
-For instance, only the solar and lunar functions are set by  
-
-* int menuIn[] = {ScreenLocalUTC, ScreenUTCLocator, ScreenLocalSunSimpler, ScreenLocalSunAzEl, ScreenLocalSunMoon, 
-                ScreenLocalMoon, ScreenMoonRiseSet, ScreenLunarEclipse};
-
-### Versions 1.0.0 - 1.1.1
-
-By default all screens are enabled with 
-
-* int menuIn[] = {0,1,2,3,4,5,22,6,7,8,9,10,11,12,13,14,19,20,21,15,16,17,18}; 
-
-
-For only the solar and lunar functions, set it to 
-* int menuIn[] = {0, 1, 2, 3, 4, 5};
-
-For the radio amateur functions WSPR sequence and NCDXF beacons, as well as solar and lunar functions:  
-* int menuIn[] = {0, 1, 2, 3, 4, 5, 6, 15, 16, 17, 18};
-
-For showing mainly the fancy clocks:
-* int menuIn[] = {0,1,7,8,9,10,11,12,19,20,21};
-
-Only one of the examples may be uncommented at a time. 
-
-
-## Ordinary time as a help for uncommon time format screens
-
-The binary, BCD, octal, hex etc screens may show time in decimal format also for the first seconds in each minute. The number of seconds per minute is set in the variable 
-* SECONDS_CLOCK_HELP
-
-Values are from 0 (never) to 60 (always). This variable is found in _clock_options.h_. In an earlier version this was set by commenting in/out '#define CLOCK_HELP', but this variable is no longer used as of version 1.02.
-
-## Native language day names for local time
-
-This is by default English since 
-* #define FEATURE_NATIVE_LANGUAGE '  ' in _clock_options.h_.
-
-Starting from v1.4.0 (2022-07-25), the language may be changed by setting FEATURE_NATIVE_LANGUAGE to one of these: 'no', 'se', 'dk', 'is', 'de', 'fr', 'es' with automatic adaptations for special letters ø, ö, å, á, é, ð, and þ. [See examples here.](https://la3za.blogspot.com/2022/08/french-spanish-german-icelandic-swedish.html)
-
-When set to a language other than English, day names are taken from the functions nativeDay() and nativeDayLong() in _clock_custom_routines.h_ whenever local time is shown. Day names for UTC time are always in English and will not change.
-
-The code can easily be adapted to more languages, especially those that require no additional special characters beyond those already in use.  
+Starting with ver 2 of the software, an ordinary user does not need to edit any of the files for choosing options. [See link to YouTube video on main page for setup] (https://github.com/la3za/Multi-Face-GPS-Clock) of GPS baudrate, PPS interrupt on/off (v 2.1 software), timezone, date format, local language, backlight level, 
 
 # Arduino Libraries
 
