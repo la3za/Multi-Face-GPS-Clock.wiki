@@ -192,9 +192,21 @@ The different clock faces are shown according to the variable in the code that s
 
 [See also explanation here.](https://la3za.blogspot.com/2023/04/clock-cycles-through-chemical-elements.html)  
 
+## New in v2.1.0 (2024-01-21):
+40. ScreenBigNumbers2
+
+41. ScreenBigNumbers2UTC
+
+42. ScreenBigNumbers3
+
+43. ScreenBigNumbers3UTC
+
+44. ScreenReminder
+
+
 ## New in v1.3.0 (2022-04-05):
 
-40. ScreenDemoClock
+45. ScreenDemoClock
 
 
 The numbers here are assigned in _clock_defines.h_
