@@ -195,9 +195,13 @@ The different clock faces are shown according to the variable in the code that s
 ## New in v2.1.0 (2024-01-21):
 40. ScreenBigNumbers2
 
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/2x3-local.jpg" width="40%">
+
 41. ScreenBigNumbers2UTC
 
 42. ScreenBigNumbers3
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/3x2-local.jpg" width="40%">
 
 43. ScreenBigNumbers3UTC
 
