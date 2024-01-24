@@ -1,6 +1,6 @@
 # Description
 
-The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and position data from a GPS. The user can change between 30+ different screens showing local time, UTC, position, solar and lunar position, their rise and set times, moon phase, date for Easter Sunday in Gregorian and Julian calendars and more. A more in-depth description is found in the form of [several blog posts](https://la3za.blogspot.com/search/label/Arduino%20clock).
+The Multi Face GPS Clock is an Arduino Mega with a 20 x 4 LCD taking time and position data from a GPS. The user can change between 40+ different screens showing local time, UTC, position, solar and lunar position, their rise and set times, moon phase, date for Easter Sunday in Gregorian and Julian calendars and more. A more in-depth description is found in the form of [several blog posts](https://la3za.blogspot.com/search/label/Arduino%20clock).
 
 # Clock faces supported
 
