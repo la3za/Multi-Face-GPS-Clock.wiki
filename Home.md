@@ -66,7 +66,7 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenCodeStatus  
 
-    New in v 2.1 is PPS (pulse per second) interrupt 1 or 0.
+    New in v 2.1 is PPS (pulse per second) interrupt 1 or 0. It must be set to 0 if PPS is unconnected. Otherwise clock won't start.
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Status-2.1.jpg" width="40%"> 
     
@@ -179,6 +179,9 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/IslamicJewish.jpg" width="40%"> 
 
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/IslamicJewish2.jpg" width="40%"> 
+
 1. ScreenGPSInfo
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/GPSStatus.jpg" width="40%"> 
@@ -207,6 +210,12 @@ The different clock faces are shown according to the variable in the code that s
 
 44. ScreenReminder
 
+    Screen shown before and after the program  'EEPROMReminder' has been run
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Reminder0.jpg" width="40%">
+
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Reminder1.jpg" width="40%">
 
 ## New in v1.3.0 (2022-04-05):
 
