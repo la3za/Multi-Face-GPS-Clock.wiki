@@ -66,7 +66,7 @@ The different clock faces are shown according to the variable in the code that s
 
 1. ScreenCodeStatus  
 
-    New in v 2.1 is PPS (pulse per second) interrupt 1 or 0. It must be set to 0 if PPS is unconnected. Otherwise clock won't start.
+    New in v 2.1 is PPS (pulse per second) interrupt 1 or 0. [More documentation on blog.](https://la3za.blogspot.com/2024/02/more-eccuarcy-for-multi-face-gps-clock.html)
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Status-2.1.jpg" width="40%"> 
     
