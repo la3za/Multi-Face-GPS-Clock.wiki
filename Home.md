@@ -221,8 +221,11 @@ The different clock faces are shown according to the variable in the code that s
 
 45. ScreenDemoClock
 
+Here's a YouTube video showing 24 screens of the Favorites subset of clock faces, using the Demo mode with 10 seconds per screen: https://youtu.be/AJEWBOJmE1E
 
-The numbers here are assigned in _clock_defines.h_
+
+
+The numbers 1, 2, 3, … are assigned in _clock_defines.h_
 
 # Local languages supported
 The day name when local time is displayed may be shown in one of the following languages in addition to English. UTC day name is always in English.
