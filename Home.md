@@ -313,5 +313,5 @@ controller
 * Versions beyond 2.1.0:
   * [SolarCalculator.h](https://www.arduino.cc/reference/en/libraries/solarcalculator/) - for predicting sun rise/set times and solar position 
 * Versions 1.0-2.1.0:
-  * [Sunrise.h](https://github.com/chaeplin/Sunrise) - for predicting sun rise/set times (Ver 1.0 - 2.1.0)
+  * [Sunrise.h](https://github.com/chaeplin/Sunrise) - for predicting sun rise/set times
   * [sunpos.h](https://github.com/k3ng/k3ng_rotator_controller/tree/master/libraries/sunpos) - solar position, taken from the K3NG rotator 
