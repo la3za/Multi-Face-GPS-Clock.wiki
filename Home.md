@@ -217,9 +217,27 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Reminder1.jpg" width="40%">
 
+## New in v2.2.0 (2024-06-09):
+
+45. ScreenEquinoxes
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Equinox.png" width="40%">
+
+46. ScreenSolarEclipse
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/SolarEclipse.png" width="40%">
+
+47. ScreenNextEvents
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/NextEvents.png" width="40%">
+
 ## New in v1.3.0 (2022-04-05):
 
-45. ScreenDemoClock
+48. ScreenDemoClock
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Demo.png" width="40%">
+
+Demo of all screens in "Random" order, and with 10 seconds per screen. 
 
 Here's a YouTube video showing 24 screens of the Favorites subset of clock faces, using the Demo mode with 10 seconds per screen: https://youtu.be/AJEWBOJmE1E
 
@@ -318,3 +336,8 @@ controller
 * Versions 1.0-2.1.0:
   * [Sunrise.h](https://github.com/chaeplin/Sunrise) - for predicting sun rise/set times
   * [sunpos.h](https://github.com/k3ng/k3ng_rotator_controller/tree/master/libraries/sunpos) - solar position, taken from the K3NG rotator 
+
+
+# Acknowledgment
+
+Some screens made with online [LCD Display Screenshot Generator](https://avtanski.net/projects/lcd/)
