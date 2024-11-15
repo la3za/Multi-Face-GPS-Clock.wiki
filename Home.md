@@ -237,7 +237,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Demo.png" width="40%">
 
-Demo of all screens in "Random" order, and with 10 seconds per screen. 
+Demo of all screens in "Random" order (may increment or decrement also), and with 10 seconds per screen. 
 
 Here's a YouTube video showing 24 screens of the Favorites subset of clock faces, using the Demo mode with 10 seconds per screen: https://youtu.be/AJEWBOJmE1E
 
