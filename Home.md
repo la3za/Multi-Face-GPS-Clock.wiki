@@ -246,7 +246,7 @@ Here's a YouTube video showing 24 screens of the Favorites subset of clock faces
 The numbers 1, 2, 3, … are assigned in _clock_defines.h_
 
 # Local languages supported
-The day name when local time is displayed may be shown in one of the following languages in addition to English. UTC day name is always in English.
+The day name when local time is displayed may be shown in one of the following languages in addition to English. 
 
 ## Original in v1.0.0 (2021-09-24)
 
