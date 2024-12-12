@@ -331,15 +331,18 @@ These libraries need to be installed properly according to how the [Arduino envi
 * [moon2.h](https://github.com/k3ng/k3ng_rotator_controller/tree/master/libraries/moon2) - lunar position from K3NG rotator controller  
 * [rotary.h](https://bitbucket.org/Dershum/rotary_button/src/master/) - rotary encoder library with push-button feature
 controller
+* Versions 2.2.2 and later:
+  * [xxx]
 * Versions 2.2.0 and later:
   * [SolarCalculator.h](https://www.arduino.cc/reference/en/libraries/solarcalculator/) - for predicting sun rise/set times and solar position 
+
+Obsolete:
+* Versions 1.0-2.2.1: 
+  * [NewLiquidCrystal I2C](https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/)
 * Versions 1.0-2.1.0:
   * [Sunrise.h](https://github.com/chaeplin/Sunrise) - for predicting sun rise/set times
   * [sunpos.h](https://github.com/k3ng/k3ng_rotator_controller/tree/master/libraries/sunpos) - solar position, taken from the K3NG rotator 
-* Versions 1.0-2.2.1: 
-  * [NewLiquidCrystal I2C](https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/)
-* Versions 2.2.2 and later:
-  * 
+
 
 # Acknowledgment
 
