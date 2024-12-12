@@ -336,8 +336,10 @@ controller
 * Versions 1.0-2.1.0:
   * [Sunrise.h](https://github.com/chaeplin/Sunrise) - for predicting sun rise/set times
   * [sunpos.h](https://github.com/k3ng/k3ng_rotator_controller/tree/master/libraries/sunpos) - solar position, taken from the K3NG rotator 
-* Versions 1.0-2.2.1 
+* Versions 1.0-2.2.1: 
   * [NewLiquidCrystal I2C](https://bitbucket.org/fmalpartida/new-liquidcrystal/downloads/)
+* Versions 2.2.2 and later:
+  * 
 
 # Acknowledgment
 
