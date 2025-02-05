@@ -231,9 +231,19 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/NextEvents.png" width="40%">
 
+## New in v2.2.2 (2025-02-04):
+
+48. ScreenProgress
+    
+    6th week and 36th day of the year. EU format with Wednesday as 3rd day of week and US format with Wednesday as 4th day of week:
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Progress-EU.png" width="40%">
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Progress-US.png" width="40%">
+
 ## New in v1.3.0 (2022-04-05):
 
-48. ScreenDemoClock
+49. ScreenDemoClock
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Demo.png" width="40%">
 
