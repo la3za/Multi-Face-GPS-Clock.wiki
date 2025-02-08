@@ -231,7 +231,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/NextEvents.png" width="40%">
 
-## New in v2.2.2 (2025-02-04):
+## New in v2.3.0 (2025-02-04):
 
 48. ScreenProgress
     
