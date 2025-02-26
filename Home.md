@@ -24,7 +24,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalSunMoon.jpg" width="40%"> 
   
-1. ScreenLocalMoon:     
+1. ScreenLocalMoon. Elevation and azimuth right now (line 2), next set (or rise) time and its azimuth, distance in 1000 km, which is 99% relative to maximum possible distance. The "(" denotes the shape of the illumination  and the dashed arrow that it is about to decrease, i.e. "waning crescent". 51% is the illumination:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/04-LocalMoon.jpg" width="40%"> 
 
@@ -109,7 +109,7 @@ The different clock faces are shown according to the variable in the code that s
 [See explanation here also.](https://la3za.blogspot.com/2021/10/updated-gpsclock.html) 
 
 ## New in v1.2.0 (2022-01-22):
-23. ScreenLocalSunSimpler:
+23. ScreenLocalSunSimpler. Local sunrise/set (line 2), civil rise/set (-6 degrees relative to horizon), and nautical (-12 degrees): 
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/SunUpDown.jpg" width="40%"> 
  
@@ -164,7 +164,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalUTCWeek.jpg" width="40%"> 
 
-1. ScreenPlanetsInner
+1. ScreenPlanetsInner. Elevation and azimuth right now, % illumination, and astronomical magnitude (absolute illumination):
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/InnerPlanetsSolar.jpg" width="40%"> 
 
@@ -175,7 +175,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/PlanetsOuter.jpg" width="40%"> 
 
-1. ScreenISOHebIslam
+1. ScreenISOHebIslam. Gregorian, Julian, Islamic, and Hebrew calendars. The Islamic and Hebrew calendars agree to within a day or so, e.g. here 1. of the month in the Islamic and 2. in the Hebrew calendar. This is because they both follow the moon, and here we are near the beginning of the month as the moon has just started to wax.
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/IslamicJewish.jpg" width="40%"> 
 
