@@ -263,7 +263,7 @@ The day name when local time is displayed may be shown in one of the following l
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/engelsk.jpg" width="40%"> 
 
-1. Norwegian (and Danish) with display of ø:
+1. Norwegian bokmål (and Danish) with display of ø:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/norsk.jpg" width="40%"> 
 
@@ -288,6 +288,8 @@ The day name when local time is displayed may be shown in one of the following l
 1. Icelandic, with display of á, ð, and Þ:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/islandsk.jpg" width="40%"> 
+
+In addition Dutch and Norwegian nynorsk. The software also has options which needs to be uncommented in order to show day names in Faroese,  Norse, or Arabic (Levantine).
 
 
 # Hardware Options
