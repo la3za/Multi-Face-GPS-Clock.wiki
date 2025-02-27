@@ -16,7 +16,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/01-UTCLocator.jpg" width="40%"> 
 
-1. ScreenLocalSun. Here is local time, and actual, civil, and nautical rise and set times for the sun, i.e. when the sun touches the horizon, and is 6 and 12 degrees below the horizon. To the right is shown solar elevation (-22 degrees) right now, local time at solar noon (13.09), and solar elevation at local noon (27 degrees):   
+1. ScreenLocalSun. Here is local time, and actual, civil, and nautical rise and set times for the sun, i.e. when the sun touches the horizon, and is 6 and 12 degrees below the horizon. To the right is shown solar elevation (-22 degrees) right now, local time at solar noon (13:09), and solar elevation at local noon (27 degrees):   
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/02-LocalSun.jpg" width="40%"> 
  
