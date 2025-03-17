@@ -182,7 +182,7 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/IslamicJewish2.jpg" width="40%"> 
 
-1. ScreenGPSInfo
+1. ScreenGPSInfo. Here 3D means a 3D fix (out of None, 2D or 3D) "A" means valid GPS Data (V is invalid data).
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/GPSStatus.jpg" width="40%"> 
 
