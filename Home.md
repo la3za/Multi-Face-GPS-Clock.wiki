@@ -254,7 +254,7 @@ The different clock faces are shown according to the variable in the code that s
 
 50. ScreenFactorization
     
-    mm:s part of time-field is treated as a 3-digit number and analyzed: Prime number or if not show prime factors. Is the number a square, a cube, or a power of 2? A factorial, a perfect number, or a Fibonacci number? The first example is 002 which is a prime and also 2! and the 3. Fibonacci number. The second example is 004 which is 2*2 and 2^2.
+    mm:s part of time-field is treated as a 3-digit number and analyzed: Prime number or if not show prime factors. Is the number a square, a cube, or a power of 2? A factorial, a perfect number, or a Fibonacci number? The first example is 002 which is a prime, 2-factorial (2!), and the 3. Fibonacci number. The second example is 004 which is 2*2 and 2^2.
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Prime-factorial-Fibonacci.jpg" width="40%"> 
 
