@@ -241,6 +241,17 @@ The different clock faces are shown according to the variable in the code that s
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/Progress-US.png" width="40%">
 
+
+## New in v2.4.0 (2025-04-06)
+
+49. ScreenLocalMonth
+    
+    Month shown using 3-letter abbreviations. Order of day-moth-year according to Time Format setting. New in this version is also 12 hour clock showing AM/PM (selectable from menu):
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalMonth-EU.png" width="40%">
+
+    <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalMonth-US.png" width="40%"> 
+
 ## New in v1.3.0 (2022-04-05):
 
 49. ScreenDemoClock
