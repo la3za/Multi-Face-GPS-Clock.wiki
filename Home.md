@@ -246,7 +246,7 @@ The different clock faces are shown according to the variable in the code that s
 
 49. ScreenLocalMonth
     
-    Month shown using 3-letter abbreviations. Order of day-month-year according to Time Format setting. New in this version is also 12 hour clock showing AM/PM (selectable from menu):
+    Month shown using 3-letter abbreviations. Order of day-month-year according to Time Format setting. New in this version is also 12 hour clock showing AM/PM (selectable from menu), with leading zero suppressed in V2.4.1:
 
     <img src="https://github.com/la3za/Multi-Face-GPS-Clock/blob/master/Images/LocalMonth-EU.jpg" width="40%">
 
